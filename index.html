@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.tailwindcss.com"></script>
+     <link rel="stylesheet" href="app.css">
+    <title>Wedding Guest Book</title>
+    
+</head>
+<body class="font-sans bg-pink-50">
+
+    <!-- HERO SECTION -->
+        <header>
+            <section class="h-screen flex items-center justify-center bg-cover bg-center relative"
+            style="background-image: url('https://assets.vogue.com/photos/68b9b38c26373ab10b6ecaa6/16:9/w_1920%2Cc_limit/198_JV304372%2520(2).jpg');">
+
+             <!-- OVERLAY -->
+             <div class="absolute inset-0 bg-black opacity-50"></div>
+
+             <!-- HERO CONTENT -->
+              <div class="relative z-10 p-6 max-w-3xl text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-white text-center mb-4">Our Wedding Guestbook</h1>
+                <p class="text-lg md:text-2xl text-white text-center mb-8">Share your wishes and memories with us!</p>
+                <div class="text-center">
+                    <a href="#guestbook" class="bg-pink-600 hover:bg-pink-700 text-white font-bold py-3 px-6 rounded-full transition duration-300">Leave a Message</a>
+                </div> 
+            </section>
+        </header>
+       
+    <!-- GUESTBOOK SECTION -->
+     <section id="guestbook" class="py-16 px-6 max-w-3xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-8 text-pink-600">Leave a Message</h2>
+
+     <!-- Form -->
+       <form class="bg-white shadow-lg rounded-2xl p-6 space-y-4">
+             <!-- NAME -->
+            <div>
+                 <label class="block text-gray-700 font-medium mb-1">Your Name</label>
+                 <input type="text" placeholder="Enter your name" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-pink-400" />
+            </div>
+
+             <!-- SELECT RELATIONSHIP -->
+            <div>
+              <label class="block text-gray-700 font-medium mb-1">Relationship to Couple</label>
+
+              <div class="relative w-full">
+                <select class="w-full border border-gray-300 flex rounded-lg px-4 py-2 appearance-none focus:outline-none focus:ring-2 focus:ring-pink-400 text-gray-500">
+                     <option value="" disabled selected class="text-gray-400">Select relationship</option>
+                     <option value="friend" class="text-gray-700">Friend</option>
+                     <option value="family" class="text-gray-700">Family</option>
+                     <option value="colleague" class="text-gray-700">Colleague</option>
+                     <option value="neighbor" class="text-gray-700">Neighbor</option>
+                     <option value="other" class="text-gray-700">Other</option>
+                </select>
+
+                <!-- SVG -->
+                <img src="arrow-down-angle-svgrepo-com.svg" alt="Dropdown Arrow" class="absolute right-4 top-1/2 -translate-y-1/2 w-2.5 h-2.5 pointer-events-none text-gray-500"/>
+
+                 </div>
+            </div>
+
+              <!-- MESSAGE -->
+            <div>
+                 <label class="block text-gray-700 font-medium mb-1">Message</label>
+                 <textarea rows="4" placeholder="Write your wishes here..." class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-pink-400 "></textarea>
+           </div>
+
+           <button type="submit" class="w-full bg-pink-500 hover:bg-pink-600 text-white font-semibold py-2 rounded-lg transition">
+             Send me Love ❤️
+          </button>
+       </form>
+       <!-- Messages Display -->
+       <div class="mt-10 space-y-4">
+          <div class="bg-white shadow rounded-lg p-4">
+              <p class="font-semibold text-pink-600">Sarah & James</p>
+              <p class="text-gray-700">“Wishing you a lifetime of love and happiness together!”</p>
+           </div>
+          <div class="bg-white shadow rounded-lg p-4">
+              <p class="font-semibold text-pink-600">Michael</p>
+              <p class="text-gray-700">“Congratulations on your beautiful wedding day!”</p>
+          </div>
+      </div>
+    </section>
+    <!-- Footer -->
+  <footer class="text-center py-6 text-gray-600">
+    With love, <span class="text-pink-500 font-semibold">[Temi & Eazi]</span> 💕
+  </footer>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
